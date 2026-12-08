@@ -1,4 +1,3 @@
-<img width="941" height="495" alt="image" src="https://github.com/user-attachments/assets/40a0e427-7add-4d07-a74a-b3462ff1b5ec" /># EZH2 in breast invasive carcinoma — exploratory bioinformatics project
 
 **Abhijeet Mishra | Third-year Biotechnology student, KIIT University | December 2026**
 
