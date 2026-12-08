@@ -13,10 +13,21 @@ Is EZH2 dysregulated in breast invasive carcinoma, and are expression or genomic
 - STRING: 11 nodes, 42 edges, 170 enriched terms; PRC2/chromatin regulation.
 - GEPIA3 supports mRNA pattern; EED not significant; LUAD higher tumour expression; CPTAC protein abundance lower in tumour.
 
-![Expression](figures/Fig01_BRCA_expression_display.png)
-![Survival](figures/Fig03_survival_display.png)
-![Genomic alterations](figures/Fig04_alterations.png)
-![STRING](figures/Fig05_STRING_display.png)
+### Tumour vs Normal Expression
+
+![Expression](./Fig01_BRCA_expression_display.png)
+
+### Kaplan–Meier Survival Analysis
+
+![Survival](./Fig03_survival_display.png)
+
+### Genomic Alterations
+
+![Genomic alterations](./Fig04_alterations.png)
+
+### STRING Protein Association Network
+
+![STRING](./Fig05_STRING_display.png)
 
 ## Reproducibility
 `data/` contains uploaded exports and derived result tables; `evidence/` contains source screenshots; `figures/` contains original and white-background / contrast-adjusted display versions. `manifest.csv` maps original names to copies and SHA256 hashes. `docs/` contains the report and portfolio materials. `AUDIT.md` records checks and limitations.
