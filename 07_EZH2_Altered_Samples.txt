@@ -1,0 +1,15 @@
+brca_tcga_pan_can_atlas_2018:TCGA-A2-A0YE-01
+brca_tcga_pan_can_atlas_2018:TCGA-A2-A0YM-01
+brca_tcga_pan_can_atlas_2018:TCGA-A8-A0A1-01
+brca_tcga_pan_can_atlas_2018:TCGA-AC-A2BK-01
+brca_tcga_pan_can_atlas_2018:TCGA-AC-A6IW-01
+brca_tcga_pan_can_atlas_2018:TCGA-AN-A0XW-01
+brca_tcga_pan_can_atlas_2018:TCGA-AR-A0TP-01
+brca_tcga_pan_can_atlas_2018:TCGA-B6-A0IN-01
+brca_tcga_pan_can_atlas_2018:TCGA-BH-A0DI-01
+brca_tcga_pan_can_atlas_2018:TCGA-BH-A18Q-01
+brca_tcga_pan_can_atlas_2018:TCGA-C8-A26X-01
+brca_tcga_pan_can_atlas_2018:TCGA-D8-A1XQ-01
+brca_tcga_pan_can_atlas_2018:TCGA-E9-A247-01
+brca_tcga_pan_can_atlas_2018:TCGA-EW-A1PB-01
+brca_tcga_pan_can_atlas_2018:TCGA-LL-A740-01

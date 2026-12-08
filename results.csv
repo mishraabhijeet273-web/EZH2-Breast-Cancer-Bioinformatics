@@ -1,0 +1,15 @@
+Analysis,Group A,n A,Group B,n B,Reported p-value,Adjusted q/FDR,Observation
+BRCA EZH2,Normal,114,Primary tumour,1097,1.11022302462516e-16,,Higher tumour TPM
+Subtype,Normal,114,Luminal,566,<1e-12,,Higher luminal
+Subtype,Normal,114,HER2 positive,37,4.01500000000166e-05,,Higher HER2+
+Subtype,Normal,114,TNBC,116,<1e-12,,Higher TNBC
+Subtype,Luminal,566,HER2 positive,37,0.040258,,Nominal only
+Subtype,Luminal,566,TNBC,116,8.88178419700125e-16,,Higher TNBC
+Subtype,HER2 positive,37,TNBC,116,0.102841,,Not significant
+Survival,High,270,Low/medium,811,0.72,,Not significant
+Clinical subtype,Altered,15,Unaltered,981,0.00686,0.0858,Not significant after correction
+LUAD EZH2,Normal,59,Primary tumour,515,<1e-12,,Higher tumour TPM
+BRCA EED,Normal,114,Primary tumour,1097,0.8061,,Not significant
+GEPIA3 EZH2,Normal,292,Tumour,1099,1.06e-154,,Median log2(TPM+1): 1.90 vs 3.48
+CPTAC EZH2,Normal,18,Primary tumour,125,5.45719936525187e-05,,Lower tumour Z-value
+STRING PPI,Expected edges,12,Observed edges,42,7.9e-12,,Portal PPI enrichment; query selection bias

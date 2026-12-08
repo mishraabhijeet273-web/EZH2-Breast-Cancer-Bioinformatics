@@ -1,0 +1,12 @@
+Date / evidence,Tool / dataset,Query and settings,Result,Source file / path,Source URL
+2026-12-06 (session),PubMed / UniProt,Human EZH2; Q15910 reviewed entry,Four papers; 746 aa canonical,data/UniProt_Q15910.txt,https://pubmed.ncbi.nlm.nih.gov/
+2026-12-06 (session),UALCAN TCGA-BRCA,EZH2; sample types; TPM; unpaired t-test,114 normal / 1097 tumour; p=1.11022302462516e-16,figures/Fig01_BRCA_expression.png; evidence/Fig01_statistics.png,https://ualcan.path.uab.edu/
+2026-12-06 (session),UALCAN TCGA-BRCA,EZH2; major subclasses; TPM,TNBC highest median; pairwise p-values in results,figures/Fig02_subtypes.png; evidence/Fig02_statistics.png,https://ualcan.path.uab.edu/
+2026-12-06 (session; plot recovered 2026-12-08),UALCAN TCGA-BRCA,EZH2; high vs low/medium; portal survival groups,270 vs 811; p=0.72,figures/Fig03_survival.png,https://ualcan.path.uab.edu/
+2026-12-06 (session),cBioPortal BRCA PanCancer Atlas,EZH2; mutations and CNA; 996 profiled samples,"15 altered; 7 amp, 5 deep deletion, 3 mutations",data/07_EZH2_*.txt; evidence/OncoPrint_original.png,https://www.cbioportal.org/
+2026-12-06 (session),cBioPortal clinical,Altered vs unaltered; subtype; chi-squared,p=0.006860; q=0.0858,evidence/clinical_statistics_screenshot.png,https://www.cbioportal.org/
+2026-12-06 (session),STRING 12.5,Homo sapiens; full network; all 8 sources; 0.700; 10/0; whole genome,11 nodes; 42 edges; 170 terms; PPI p=7.9e-12,data/STRING_interactions.tsv; data/11_EZH2_All_Enrichment.tsv,https://string-db.org/
+2026-12-06 (session),UALCAN TCGA-LUAD,EZH2; sample types; TPM,59 normal / 515 tumour; p<1e-12,figures/S1_LUAD.png; evidence/S1_statistics.png,https://ualcan.path.uab.edu/
+2026-12-06 (session),UALCAN TCGA-BRCA,EED; sample types; TPM,114 normal /1097 tumour; p=0.8061,figures/S2_EED.png; evidence/S2_statistics.png,https://ualcan.path.uab.edu/
+2026-12-08 (session),GEPIA3 BRCA,EZH2; boxplot; TCGA+GTEx; |log2FC| cutoff 1; q cutoff 0.01,1099 tumour /292 normal; p=1.06e-154,figures/S3_GEPIA3.png; data/GEPIA3_statistics.csv,https://gepia3.bioinfoliu.com/express/ediy/
+2026-12-08 (session),UALCAN CPTAC breast cancer,EZH2 total protein; Z-value; unpaired t-test,18 normal /125 tumour; p=5.45719936525187e-5,figures/S4_CPTAC.png; evidence/S4_statistics.png,https://ualcan.path.uab.edu/

@@ -1,0 +1,27 @@
+# EZH2 in breast invasive carcinoma — exploratory bioinformatics project
+
+**Abhijeet Mishra | Third-year Biotechnology student, KIIT University | December 2026**
+
+## Research question
+Is EZH2 dysregulated in breast invasive carcinoma, and are expression or genomic alterations associated with clinical features?
+
+## Main findings
+- TCGA-BRCA EZH2 mRNA higher in tumours (114 normal, 1,097 tumour; portal p=1.11e-16).
+- TNBC highest median among displayed major subclasses; HER2+ versus TNBC not significant.
+- Survival p=0.72 (not significant).
+- 15/996 samples altered (7 amplifications, 5 deep deletions, 3 mutations).
+- STRING: 11 nodes, 42 edges, 170 enriched terms; PRC2/chromatin regulation.
+- GEPIA3 supports mRNA pattern; EED not significant; LUAD higher tumour expression; CPTAC protein abundance lower in tumour.
+
+![Expression](figures/Fig01_BRCA_expression_display.png)
+![Survival](figures/Fig03_survival_display.png)
+![Genomic alterations](figures/Fig04_alterations.png)
+![STRING](figures/Fig05_STRING_display.png)
+
+## Reproducibility
+`data/` contains uploaded exports and derived result tables; `evidence/` contains source screenshots; `figures/` contains original and white-background / contrast-adjusted display versions. `manifest.csv` maps original names to copies and SHA256 hashes. `docs/` contains the report and portfolio materials. `AUDIT.md` records checks and limitations.
+
+Run `python code/verify.py` from the repository root (Python 3; standard library and networkx). Portal statistical outputs are not recalculated without the underlying data. Report references provide DOI and database URLs. Research papers are not redistributed.
+
+## Scope
+Educational, retrospective and hypothesis-generating; not a validated prognostic biomarker, publication or clinical study. GEPIA3 shares TCGA data with UALCAN. RNA and protein cohorts are not paired. AI-assisted documentation and numerical audit; student review required before submission.
