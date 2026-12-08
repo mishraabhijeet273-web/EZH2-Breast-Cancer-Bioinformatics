@@ -1,4 +1,4 @@
-# EZH2 in breast invasive carcinoma — exploratory bioinformatics project
+<img width="941" height="495" alt="image" src="https://github.com/user-attachments/assets/40a0e427-7add-4d07-a74a-b3462ff1b5ec" /># EZH2 in breast invasive carcinoma — exploratory bioinformatics project
 
 **Abhijeet Mishra | Third-year Biotechnology student, KIIT University | December 2026**
 
@@ -30,20 +30,11 @@ Is EZH2 dysregulated in breast invasive carcinoma, and are expression or genomic
 ![STRING](./Fig05_STRING_display.png)
 
 ## Reproducibility
-`data/` contains uploaded exports and derived result tables; `evidence/` contains source screenshots; `figures/` contains original and white-background / contrast-adjusted display versions. `manifest.csv` maps original names to copies and SHA256 hashes. `docs/` contains the report and portfolio materials. `AUDIT.md` records checks and limitations.
+Original data exports, statistical results, research figures and supporting evidence are included in this repository. The research report provides detailed methodology, results and scientific references.
+The Python verification script supports numerical checks of genomic alterations and protein association data. Portal-reported statistical results were not independently recalculated.
 
-Run `python code/verify.py` from the repository root (Python 3; standard library and networkx). Portal statistical outputs are not recalculated without the underlying data. Report references provide DOI and database URLs. Research papers are not redistributed.
+## Scope and Limitations
+This exploratory study investigates the expression and clinical relevance of EZH2 in breast cancer using publicly available datasets. GEPIA3 and UALCAN share TCGA data, while RNA and protein analyses use different cohorts. Further experimental and clinical validation is required.
 
-## Scope
-This exploratory bioinformatics project
-investigates the expression and clinical
-relevance of EZH2 in breast cancer using
-publicly available datasets. The findings
-require further experimental and clinical
-validation.
-
-GEPIA3 and UALCAN share TCGA data, while
-RNA and protein analyses use different cohorts.
-
-AI tools assisted with documentation and
-numerical verification.
+## Contribution
+I performed database analyses, collected research evidence and generated visualizations using UALCAN, cBioPortal, STRING and GEPIA3. AI tools supported data organization, analysis scripting, numerical verification and scientific documentation.
