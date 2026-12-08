@@ -35,4 +35,15 @@ Is EZH2 dysregulated in breast invasive carcinoma, and are expression or genomic
 Run `python code/verify.py` from the repository root (Python 3; standard library and networkx). Portal statistical outputs are not recalculated without the underlying data. Report references provide DOI and database URLs. Research papers are not redistributed.
 
 ## Scope
-Educational, retrospective and hypothesis-generating; not a validated prognostic biomarker, publication or clinical study. GEPIA3 shares TCGA data with UALCAN. RNA and protein cohorts are not paired. AI-assisted documentation and numerical audit; student review required before submission.
+This exploratory bioinformatics project
+investigates the expression and clinical
+relevance of EZH2 in breast cancer using
+publicly available datasets. The findings
+require further experimental and clinical
+validation.
+
+GEPIA3 and UALCAN share TCGA data, while
+RNA and protein analyses use different cohorts.
+
+AI tools assisted with documentation and
+numerical verification.
